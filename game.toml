@@ -1,0 +1,9 @@
+# Game repo configuration for tools-l10n-ko
+slug = "just-act-natural"
+steam_appid = 1485080
+adapter = "just-act-natural"     # 파이프라인 어댑터 없음 -- scripts/extract.py, scripts/build_patch.py 가 Unity 에셋/DLL 을 직접 고친다
+track = "a"                      # 설치기(zstd_delta) 트랙
+pipeline_repo = "/mnt/h/02_Workspace/40_WSL/kjk-l10n-ko/tools-l10n-ko"
+pipeline_ref = "main"
+source = "/mnt/s/Installation/Steam/steamapps/common/Just Act Natural"
+font = "그리운/그리운 코코초이툰"

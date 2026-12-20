@@ -1,0 +1,539 @@
+{
+ "game_name": "Just Act Natural",
+ "exe_name": "JustActNatural",
+ "game_version": "v1.96",
+ "patch_date": "2026-12-20",
+ "game_exe": "JustActNatural.exe",
+ "steam_dirs": [
+  "Just Act Natural"
+ ],
+ "backup_dir": "kor_bak",
+ "files": [
+  {
+   "path": "JustActNatural_Data/Managed/Assembly-CSharp.dll",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level0",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level1",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level10",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level11",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level12",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level13",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level14",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level15",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level16",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level17",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level18",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level19",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level2",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level20",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level21",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level22",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level23",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level24",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level25",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level26",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level27",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level28",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level29",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level3",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level30",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level31",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level32",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level33",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level34",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level35",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level36",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level37",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level38",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level39",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level4",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level40",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level41",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level42",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level43",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level44",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level45",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level46",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level47",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level48",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level49",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level5",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level50",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level51",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level52",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level53",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level54",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level55",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level56",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level57",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level58",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level59",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level6",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level60",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level61",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level62",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level63",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level64",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level65",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level66",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level67",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level68",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level69",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level7",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level70",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level71",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level72",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level73",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level74",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level75",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level76",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level77",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level78",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level79",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level8",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level80",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level81",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level82",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level83",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level84",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level85",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level86",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level87",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level88",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level89",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level9",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level90",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level91",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level92",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level93",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level94",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/level95",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/resources.assets",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/sharedassets0.assets",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/sharedassets1.assets",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/sharedassets14.assets",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/sharedassets2.assets",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/sharedassets32.assets",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/sharedassets59.assets",
+   "mode": "zstd_delta",
+   "gate": true
+  },
+  {
+   "path": "JustActNatural_Data/sharedassets68.assets",
+   "mode": "zstd_delta",
+   "gate": true
+  }
+ ],
+ "header": "=============================================================================================\n Just Act Natural 한글 패치 (v1.96) (2026-12-20)\n=============================================================================================\n\n 검수 : 김작가\n 작업/번역 : Claude Sonnet 5.5/Deepseek v4 flash\n 사용 폰트 : 그리운 코코초이툰 (그리운)\n\n * 본 패치는 팬 번역이며 판매·유료 재배포를 금지합니다.\n * 게임의 저작권은 개발사 및 배급사 등 원 권리자에게 있으며, 본 패치는 공식과 무관합니다.\n * 오류, 오타는 kimjakka96@gmail.com로 제보해주시면 수정 배포하도록 하겠습니다.\n\n=============================================================================================\n\n [패치 내용]\n * 메뉴·로비·인게임 UI 문장 번역 (JustActNatural_Data/level*, sharedassets*.assets)\n * 업적·아이템·보너스 설명 번역 (JustActNatural_Data/sharedassets*.assets)\n * 시상식 대사·접속 오류·조작 안내 번역 (JustActNatural_Data/Managed/Assembly-CSharp.dll)\n * 게임 모드·메뉴 버튼 그림 한글화 (JustActNatural_Data/sharedassets0.assets, sharedassets1.assets)\n * 한글 폰트 적용 (JustActNatural_Data/sharedassets0.assets, resources.assets, sharedassets1.assets)\n\n 원본 파일은 게임 폴더의 kor_bak 폴더에 백업됩니다.\n 설치 후 게임을 실행하면 바로 적용됩니다.\n\n=============================================================================================\n"
+}

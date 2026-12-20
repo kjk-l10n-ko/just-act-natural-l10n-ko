@@ -1,0 +1,14 @@
+# Generated / source files -- never commit
+source/
+backup/
+work/
+build/
+dist/
+out/
+.env
+__pycache__/
+*.pyc
+# translating-po 작업 폴더 (배치/결과 JSON)
+locales/.translate/
+# 게임에서 뽑은 원본 그림과 그 위에 그린 렌더 결과 -- 게임 데이터라 커밋하지 않는다 (scripts/images.py export/render 로 재생성)
+assets/images/
