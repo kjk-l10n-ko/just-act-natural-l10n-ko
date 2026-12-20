@@ -6,38 +6,27 @@ msgstr ""
 
 #. x1
 msgctxt "gm/7ee0e82f"
-msgid ""
-"<color=#6BD1FF>HIDERS</color> are all trying to race to the "
-"<color=#6BD1FF>FINISH LINE"
+msgid "<color=#6BD1FF>HIDERS</color> are all trying to race to the <color=#6BD1FF>FINISH LINE"
 msgstr "<color=#6BD1FF>숨는 사람</color>은 모두 <color=#6BD1FF>결승선</color>을 향해 달려요"
 
 #. x1
 msgctxt "gm/f2054eb2"
-msgid ""
-"<color=#6BD1FF>HIDERS</color> get more points the closer they are to a "
-"Celebrity."
+msgid "<color=#6BD1FF>HIDERS</color> get more points the closer they are to a Celebrity."
 msgstr "<color=#6BD1FF>숨는 사람</color>은 유명인 가까이 있을수록 점수를 더 받아요."
 
 #. x1
 msgctxt "gm/1db4d63e"
-msgid ""
-"<color=#6BD1FF>STAB</color> the NPC <color=#FF8B8B>KING</color> and his  "
-"<color=#FF8B8B>NOBLES</color> to win."
-msgstr ""
-"NPC <color=#FF8B8B>왕</color>과 <color=#FF8B8B>귀족들</color>을 "
-"<color=#6BD1FF>찔러</color> 승리하세요."
+msgid "<color=#6BD1FF>STAB</color> the NPC <color=#FF8B8B>KING</color> and his  <color=#FF8B8B>NOBLES</color> to win."
+msgstr "NPC <color=#FF8B8B>왕</color>과 <color=#FF8B8B>귀족들</color>을 <color=#6BD1FF>찔러</color> 승리하세요."
 
 #. x1
 msgctxt "gm/e4b5b0ee"
-msgid ""
-"<color=#FF8B8B>Assassinate</color> the other players with a throwing knife "
-"for points."
+msgid "<color=#FF8B8B>Assassinate</color> the other players with a throwing knife for points."
 msgstr "던지는 칼로 다른 플레이어를 <color=#FF8B8B>암살</color>하고 점수를 얻으세요."
 
 #. x1
 msgctxt "gm/f2dbcfe1"
-msgid ""
-"Act like an NPC to avoid detection from the <color=#FF8B8B>SEEKER</color>.  "
+msgid "Act like an NPC to avoid detection from the <color=#FF8B8B>SEEKER</color>.  "
 msgstr "NPC인 척해서 <color=#FF8B8B>술래</color>에게 들키지 마세요.  "
 
 #. x1
@@ -47,9 +36,7 @@ msgstr "<color=#6BD1FF>숨는 사람</color>은 모두 한 팀이에요."
 
 #. x1
 msgctxt "gm/20ee824b"
-msgid ""
-"All players are Hiders. Find and kill the other Hider players without "
-"revealing yourself. "
+msgid "All players are Hiders. Find and kill the other Hider players without revealing yourself. "
 msgstr "모든 플레이어가 숨는 사람입니다. 정체를 들키지 않고 다른 숨는 사람을 찾아 처치하세요. "
 
 #. x1
@@ -69,28 +56,22 @@ msgstr "위에 있는 <color=#FF8B8B>술래</color>에게 들키지 마세요. "
 
 #. x1
 msgctxt "gm/51c71beb"
-msgid ""
-"Avoid lingering to avoid detection from the <color=#FF8B8B>SEEKER</color>."
+msgid "Avoid lingering to avoid detection from the <color=#FF8B8B>SEEKER</color>."
 msgstr "한곳에 오래 머물지 마세요. <color=#FF8B8B>술래</color>에게 들킬 수 있어요."
 
 #. x1
 msgctxt "gm/548e7199"
-msgid ""
-"Be nearby NPC <color=#6BD1FF>Celebrities</color> to earn points over time"
+msgid "Be nearby NPC <color=#6BD1FF>Celebrities</color> to earn points over time"
 msgstr "NPC <color=#6BD1FF>유명인</color> 근처에 있으면 시간이 지날수록 점수를 얻어요"
 
 #. x1
 msgctxt "gm/7aecec17"
-msgid ""
-"Be the first to reach the finish line without revealing yourself as a Human "
-"player"
+msgid "Be the first to reach the finish line without revealing yourself as a Human player"
 msgstr "사람 플레이어인 걸 들키지 않고 가장 먼저 결승선에 도착하세요"
 
 #. x1
 msgctxt "gm/8f293245"
-msgid ""
-"Blend in with Goose NPCs to sneak up and eat the "
-"<color=#6BD1FF>BREAD</color> players."
+msgid "Blend in with Goose NPCs to sneak up and eat the <color=#6BD1FF>BREAD</color> players."
 msgstr "거위 NPC 사이에 섞여 몰래 다가가 <color=#6BD1FF>식빵</color> 플레이어를 잡아먹으세요."
 
 #. x1
@@ -100,9 +81,7 @@ msgstr "인기 몰이"
 
 #. x1
 msgctxt "gm/1c71905a"
-msgid ""
-"Collect <color=#6BD1FF>COINS</color> for points as you search for other "
-"players."
+msgid "Collect <color=#6BD1FF>COINS</color> for points as you search for other players."
 msgstr "다른 플레이어를 찾으면서 <color=#6BD1FF>코인</color>을 모아 점수를 얻으세요."
 
 #. x1
@@ -117,9 +96,7 @@ msgstr "<color=#6BD1FF>다이아몬드</color>를 모으세요"
 
 #. x1
 msgctxt "gm/f16d1e84"
-msgid ""
-"Collect Diamonds across the map without revealing yourself as a human player"
-" to the Seeker above."
+msgid "Collect Diamonds across the map without revealing yourself as a human player to the Seeker above."
 msgstr "위에 있는 술래에게 사람 플레이어인 걸 들키지 않고 맵 곳곳의 다이아몬드를 모으세요."
 
 #. x1
@@ -134,9 +111,7 @@ msgstr "다이아몬드 잡기"
 
 #. x1
 msgctxt "gm/99ccc15b"
-msgid ""
-"Earn Points by being near celebrity NPCs. Avoid lingering to avoid detection"
-" from the Seeker. "
+msgid "Earn Points by being near celebrity NPCs. Avoid lingering to avoid detection from the Seeker. "
 msgstr "유명인 NPC 근처에 있으면 점수를 얻어요. 술래에게 들키지 않게 오래 머물지 마세요. "
 
 #. x1
@@ -146,9 +121,7 @@ msgstr "<color=#6BD1FF>보안관 모자</color>를 쓰고 점수를 얻으세요
 
 #. x1
 msgctxt "gm/8cae84ca"
-msgid ""
-"Every 15 seconds, there's a <color=#6BD1FF>HINT</color> of the "
-"<color=#6BD1FF>HAT</color>'s  position."
+msgid "Every 15 seconds, there's a <color=#6BD1FF>HINT</color> of the <color=#6BD1FF>HAT</color>'s  position."
 msgstr "15초마다 <color=#6BD1FF>모자</color>의 위치 <color=#6BD1FF>힌트</color>가 나와요."
 
 #. x2
@@ -158,17 +131,13 @@ msgstr "당신은 \\n<color=#6BD1FF>숨는 사람 </color> "
 
 #. x1
 msgctxt "gm/b00c1f86"
-msgid ""
-"Everyone is a Hider. Collect all fruit types while knocking out other "
-"players."
+msgid "Everyone is a Hider. Collect all fruit types while knocking out other players."
 msgstr "모두가 숨는 사람입니다. 다른 플레이어를 기절시키며 모든 종류의 과일을 모으세요."
 
 #. x1
 msgctxt "gm/8df12828"
-msgid ""
-"Free shot <color=#6BD1FF>HIDERS</color> from <color=#6BD1FF>JAIL</color>."
-msgstr ""
-"<color=#6BD1FF>감옥</color>에 갇힌 <color=#6BD1FF>숨는 사람</color>을 자유롭게 쏴 주세요."
+msgid "Free shot <color=#6BD1FF>HIDERS</color> from <color=#6BD1FF>JAIL</color>."
+msgstr "<color=#6BD1FF>감옥</color>에 갇힌 <color=#6BD1FF>숨는 사람</color>을 자유롭게 쏴 주세요."
 
 #. x1
 msgctxt "gm/29e327f1"
@@ -187,25 +156,18 @@ msgstr "숨는 사람은 아래의 <color=#6BD1FF>다이아몬드</color>를 노
 
 #. x1
 msgctxt "gm/4cfc72f4"
-msgid ""
-"Hiders are fighting for control of the <color=#6BD1FF>SHERIFF HAT</color>"
+msgid "Hiders are fighting for control of the <color=#6BD1FF>SHERIFF HAT</color>"
 msgstr "숨는 사람들이 <color=#6BD1FF>보안관 모자</color>를 두고 다퉈요"
 
 #. x1
 msgctxt "gm/10850389"
-msgid ""
-"Hiders get points for wearing the sheriff hat. Other hiders try to steal the"
-" hat, all while The Seeker watches from above..(3+ players only)"
-msgstr ""
-"숨는 사람은 보안관 모자를 쓰면 점수를 얻어요. 다른 숨는 사람은 모자를 빼앗으려 하고, 술래는 위에서 지켜봐요.. (3인 이상)"
+msgid "Hiders get points for wearing the sheriff hat. Other hiders try to steal the hat, all while The Seeker watches from above..(3+ players only)"
+msgstr "숨는 사람은 보안관 모자를 쓰면 점수를 얻어요. 다른 숨는 사람은 모자를 빼앗으려 하고, 술래는 위에서 지켜봐요.. (3인 이상)"
 
 #. x1
 msgctxt "gm/2f6e0fd2"
-msgid ""
-"Keep the <color=#6BD1FF>KING</color> or any <color=#6BD1FF>NOBLE</color> "
-"alive until the end of the round."
-msgstr ""
-"라운드가 끝날 때까지 <color=#6BD1FF>왕</color>과 <color=#6BD1FF>귀족</color>을 지키세요."
+msgid "Keep the <color=#6BD1FF>KING</color> or any <color=#6BD1FF>NOBLE</color> alive until the end of the round."
+msgstr "라운드가 끝날 때까지 <color=#6BD1FF>왕</color>과 <color=#6BD1FF>귀족</color>을 지키세요."
 
 #. x1
 msgctxt "gm/11de4054"
@@ -224,11 +186,8 @@ msgstr "근접 무기로 다른 플레이어를 기절시키세요."
 
 #. x1
 msgctxt "gm/39a41b7b"
-msgid ""
-"Look for <color=#6BD1FF>HIDERS</color> trying to be nearby the NPC "
-"<color=#6BD1FF>Celebrities</color>."
-msgstr ""
-"NPC <color=#6BD1FF>유명인</color> 근처에 있는 <color=#6BD1FF>숨는 사람</color>을 찾으세요."
+msgid "Look for <color=#6BD1FF>HIDERS</color> trying to be nearby the NPC <color=#6BD1FF>Celebrities</color>."
+msgstr "NPC <color=#6BD1FF>유명인</color> 근처에 있는 <color=#6BD1FF>숨는 사람</color>을 찾으세요."
 
 #. x1
 msgctxt "gm/d82cc6f6"
@@ -242,16 +201,12 @@ msgstr "Just Act Natural의 게임 모드를 무작위로 즐겨요!"
 
 #. x1
 msgctxt "gm/22dfe741"
-msgid ""
-"Players collect coins as bread while a rogue goose hunts them down. Players "
-"eaten by the goose become goose themselves!"
+msgid "Players collect coins as bread while a rogue goose hunts them down. Players eaten by the goose become goose themselves!"
 msgstr "식빵 플레이어는 코인을 모으고, 정체불명의 거위는 식빵을 사냥해요. 거위에게 잡아먹힌 플레이어는 거위가 돼요!"
 
 #. x1
 msgctxt "gm/cbdf9ad5"
-msgid ""
-"Prevent any <color=#6BD1FF>HIDERS</color> from opening the "
-"<color=#6BD1FF>JAIL</color>."
+msgid "Prevent any <color=#6BD1FF>HIDERS</color> from opening the <color=#6BD1FF>JAIL</color>."
 msgstr "<color=#6BD1FF>숨는 사람</color>이 <color=#6BD1FF>감옥</color>을 열지 못하게 막으세요."
 
 #. x1
@@ -266,9 +221,7 @@ msgstr "스캐빈저"
 
 #. x1
 msgctxt "gm/3fe4fb0c"
-msgid ""
-"Seeker must protect the King and his nobles from the assassins hidden in the"
-" crowd."
+msgid "Seeker must protect the King and his nobles from the assassins hidden in the crowd."
 msgstr "술래는 군중 속에 숨은 암살자로부터 왕과 귀족을 지켜야 해요."
 
 #. x1
@@ -293,9 +246,7 @@ msgstr "<color=#6BD1FF>아이템</color>으로 숨는 사람을 찾으세요"
 
 #. x1
 msgctxt "gm/a7226724"
-msgid ""
-"Use <color=#6BD1FF>ITEMS</color> to help you detect the "
-"<color=#6BD1FF>HIDER</color>s."
+msgid "Use <color=#6BD1FF>ITEMS</color> to help you detect the <color=#6BD1FF>HIDER</color>s."
 msgstr "<color=#6BD1FF>아이템</color>으로 <color=#6BD1FF>숨는 사람</color>을 찾아내세요."
 
 #. x1
@@ -335,9 +286,7 @@ msgstr "유명인에게 가까울수록 점수를 더 받아요."
 
 #. x1
 msgctxt "gm/8e23fada"
-msgid ""
-"You will recieve a warning when the<color=#FF8B8B>KILLER GOOSE</color> is "
-"nearby..."
+msgid "You will recieve a warning when the<color=#FF8B8B>KILLER GOOSE</color> is nearby..."
 msgstr "<color=#FF8B8B>살인 거위</color>가 가까이 오면 경고가 울려요..."
 
 #. x1
@@ -583,9 +532,7 @@ msgstr "공개 방 개설 "
 #. x1
 #, fuzzy
 msgctxt "so/Guide/40cc9618"
-msgid ""
-"Izumi Fox from Astral Ticket Comics. One of the winners of our Just Act "
-"Natural custom skin contest!"
+msgid "Izumi Fox from Astral Ticket Comics. One of the winners of our Just Act Natural custom skin contest!"
 msgstr "Astral Ticket Comics의 Izumi Fox. 커스텀 스킨 콘테스트 우승작입니다!"
 
 #. x1
@@ -598,7 +545,7 @@ msgstr "이 의상을 보유한 사람이 있는 로비에 참가"
 #, fuzzy
 msgctxt "so/Guide/4b06e6ee"
 msgid "Link Sculplings and JustActNatural"
-msgstr "스컬플링과 JustActNatural 연동"
+msgstr "Sculplings와 JustActNatural 연동"
 
 #. x1
 #, fuzzy
@@ -646,19 +593,19 @@ msgstr "Just Act Natural 75판 플레이"
 #, fuzzy
 msgctxt "so/Guide/e9c203d9"
 msgid "Purchase the 'Museum' DLC to unlock this icon"
-msgstr "'뮤지엄' DLC를 구매해 이 아이콘 잠금 해제"
+msgstr "'Museum' DLC를 구매해 이 아이콘 잠금 해제"
 
 #. x2
 #, fuzzy
 msgctxt "so/Guide/535e500a"
 msgid "Purchase the 'Museum' DLC to unlock this name card"
-msgstr "'뮤지엄' DLC를 구매하면 이 이름표를 해금할 수 있어요"
+msgstr "'Museum' DLC를 구매하면 이 이름표를 해금할 수 있어요"
 
 #. x8
 #, fuzzy
 msgctxt "so/Guide/df22e262"
 msgid "Purchase the 'Museum' DLC to unlock this outfit"
-msgstr "'뮤지엄' DLC를 구매해 이 의상 잠금 해제"
+msgstr "'Museum' DLC를 구매해 이 의상 잠금 해제"
 
 #. x1
 #, fuzzy
@@ -693,33 +640,25 @@ msgstr "우주선 스테이지에서 총 50점 획득"
 #. x1
 #, fuzzy
 msgctxt "so/Guide/158a28a9"
-msgid ""
-"Survive as Bread until the end of the round in a 'Goose on the Loose' game "
-"with at least 5 players."
+msgid "Survive as Bread until the end of the round in a 'Goose on the Loose' game with at least 5 players."
 msgstr "5인 이상 '거위 주의보' 게임에서 식빵으로 라운드 끝까지 생존하세요."
 
 #. x1
 #, fuzzy
 msgctxt "so/Guide/6e2563f3"
-msgid ""
-"This is an original character created by @Lepchin, a fan who was one of the "
-"winners of our Just Act Natural custom skin contest!"
+msgid "This is an original character created by @Lepchin, a fan who was one of the winners of our Just Act Natural custom skin contest!"
 msgstr "@Lepchin 팬이 만든 오리지널 캐릭터입니다. 커스텀 스킨 콘테스트 우승작이에요!"
 
 #. x1
 #, fuzzy
 msgctxt "so/Guide/1301f01c"
-msgid ""
-"This is an original character created by @mallow_VT, a fan who was one of "
-"the winners of our Just Act Natural custom skin contest!"
+msgid "This is an original character created by @mallow_VT, a fan who was one of the winners of our Just Act Natural custom skin contest!"
 msgstr "@mallow_VT 팬이 만든 오리지널 캐릭터입니다. 커스텀 스킨 콘테스트 우승작이에요!"
 
 #. x1
 #, fuzzy
 msgctxt "so/Guide/36c3d055"
-msgid ""
-"This is an original character created by @xscorplingx, a fan who was one of "
-"the winners of our Just Act Natural custom skin contest!"
+msgid "This is an original character created by @xscorplingx, a fan who was one of the winners of our Just Act Natural custom skin contest!"
 msgstr "@xscorplingx 팬이 만든 오리지널 캐릭터입니다. 커스텀 스킨 콘테스트 우승작이에요!"
 
 #. x1
@@ -761,38 +700,31 @@ msgstr "단일 라운드에서 가장 많은 점수를 얻은 플레이어에게
 #. x1
 #, fuzzy
 msgctxt "so/bonusDescription/874e63c8"
-msgid ""
-"This goes to the player who survived as a hider until the end of the round "
-"the most times."
+msgid "This goes to the player who survived as a hider until the end of the round the most times."
 msgstr "숨는 사람으로서 라운드 끝까지 가장 많이 살아남은 플레이어에게 돌아갑니다."
 
 #. x1
 #, fuzzy
 msgctxt "so/bonusDescription/47f7104b"
-msgid ""
-"This goes to the player who traveled the most distance between all the game "
-"modes."
+msgid "This goes to the player who traveled the most distance between all the game modes."
 msgstr "모든 게임 모드를 통틀어 가장 먼 거리를 이동한 플레이어에게 돌아갑니다."
 
 #. x1
 #, fuzzy
 msgctxt "so/bonusDescription/1981d7e4"
-msgid ""
-"This goes to the player who used the most ITEMS between all the game modes."
+msgid "This goes to the player who used the most ITEMS between all the game modes."
 msgstr "모든 게임 모드를 통틀어 아이템을 가장 많이 사용한 플레이어에게 돌아갑니다."
 
 #. x1
 #, fuzzy
 msgctxt "so/bonusDescription/5e3de49b"
-msgid ""
-"This one goes to the player who got killed the most. That's it, really."
+msgid "This one goes to the player who got killed the most. That's it, really."
 msgstr "가장 많이 죽은 플레이어에게 돌아갑니다. 그게 다예요."
 
 #. x1
 #, fuzzy
 msgctxt "so/bonusDescription/5b0dca1b"
-msgid ""
-"This one goes to the player who lost the most points in a single round."
+msgid "This one goes to the player who lost the most points in a single round."
 msgstr "단일 라운드에서 가장 많은 점수를 잃은 플레이어에게 돌아갑니다."
 
 #. x1
@@ -852,9 +784,7 @@ msgstr "데스 레이스 한 라운드에서 가장 먼저 결승선 도착"
 #. x1
 #, fuzzy
 msgctxt "so/displayDescription/bf4232ae"
-msgid ""
-"Collect 6 diamonds in one round of Diamond Grab(In a game of at least 3 "
-"players)"
+msgid "Collect 6 diamonds in one round of Diamond Grab(In a game of at least 3 players)"
 msgstr "다이아몬드 잡기 한 라운드에서 다이아몬드 6개 모으기(3명 이상 경기)"
 
 #. x1
@@ -914,9 +844,7 @@ msgstr "한 경기에서 -50점 미만 기록"
 #. x1
 #, fuzzy
 msgctxt "so/displayDescription/05b0125c"
-msgid ""
-"In one round, kill all the Hider players as the Seeker. (In a match of at "
-"least 3 players)"
+msgid "In one round, kill all the Hider players as the Seeker. (In a match of at least 3 players)"
 msgstr "한 라운드에서 술래로서 숨는 사람을 전부 처치하세요. (최소 3인 매치)"
 
 #. x1
@@ -946,9 +874,7 @@ msgstr "어쌔신 게임 한 판에서 플레이어 7명 처치"
 #. x1
 #, fuzzy
 msgctxt "so/displayDescription/be0e5a53"
-msgid ""
-"Kill all Hider players in less than 30 seconds as the Seeker. (In a game "
-"with 4 or more players)"
+msgid "Kill all Hider players in less than 30 seconds as the Seeker. (In a game with 4 or more players)"
 msgstr "4명 이상인 경기에서 술래로 30초 안에 숨는 사람 전원 처치"
 
 #. x1
@@ -979,14 +905,12 @@ msgstr "Just Act Natural 50판 플레이"
 #, fuzzy
 msgctxt "so/displayDescription/88969574"
 msgid "Steal from the Museum"
-msgstr "뮤지엄에서 훔치기"
+msgstr "Museum에서 훔치기"
 
 #. x1
 #, fuzzy
 msgctxt "so/displayDescription/82131b5b"
-msgid ""
-"Survive until the end of the round as bread in a 'Goose on the Loose' match "
-"with at least 5 players"
+msgid "Survive until the end of the round as bread in a 'Goose on the Loose' match with at least 5 players"
 msgstr "최소 5명인 '거위 주의보' 경기에서 식빵으로 라운드 끝까지 생존"
 
 #. x1
@@ -1161,7 +1085,7 @@ msgstr "마스터 도둑"
 #, fuzzy
 msgctxt "so/displayName/47d52ccb"
 msgid "Museum Theif"
-msgstr "뮤지엄 도둑"
+msgstr "Museum 도둑"
 
 #. x1
 #, fuzzy
@@ -1208,23 +1132,19 @@ msgstr "무작위로 쏘지만 신은 없다"
 #. x1
 #, fuzzy
 msgctxt "so/itemDescription/836ffcae"
-msgid ""
-"Allows you to turn the camera without rotating your player for a short time."
+msgid "Allows you to turn the camera without rotating your player for a short time."
 msgstr "잠시 동안 플레이어를 회전하지 않고 카메라만 돌릴 수 있어요."
 
 #. x2
 #, fuzzy
 msgctxt "so/itemDescription/fda5290a"
-msgid ""
-"Create a large smoke cloud in the area that the Seeker cannot see through."
+msgid "Create a large smoke cloud in the area that the Seeker cannot see through."
 msgstr "그 지역에 술래가 뚫고 볼 수 없는 큰 연기 구름을 만듭니다."
 
 #. x1
 #, fuzzy
 msgctxt "so/itemDescription/db2620e5"
-msgid ""
-"Launch an icicle directly in front of you that will freeze the first player "
-"it hits for a short time (ignores NPCs)."
+msgid "Launch an icicle directly in front of you that will freeze the first player it hits for a short time (ignores NPCs)."
 msgstr "정면으로 고드름을 쏘아 처음 맞은 플레이어를 잠시 얼려요(NPC는 무시)."
 
 #. x1
@@ -1236,16 +1156,13 @@ msgstr "발사해 다른 플레이어를 얼려요"
 #. x1
 #, fuzzy
 msgctxt "so/itemDescription/c082b950"
-msgid ""
-"Place a trap on the ground that will trigger an alarm when another Hider "
-"enters it, revealing their location to the Seeker."
+msgid "Place a trap on the ground that will trigger an alarm when another Hider enters it, revealing their location to the Seeker."
 msgstr "바닥에 함정을 설치해, 다른 숨는 사람이 들어오면 경보가 울려 술래에게 위치를 알려요."
 
 #. x1
 #, fuzzy
 msgctxt "so/itemDescription/4d1247b5"
-msgid ""
-"Prevent all players in a small area around you from moving for a few seconds"
+msgid "Prevent all players in a small area around you from moving for a few seconds"
 msgstr "주변 좁은 지역의 모든 플레이어를 몇 초간 움직이지 못하게 해요"
 
 #. x1
@@ -1374,9 +1291,7 @@ msgstr "1위 승리"
 #. x1
 #, fuzzy
 msgctxt "tmp/4ce7587d"
-msgid ""
-"(If I forgot you please yell at me in the discord. Do not be polite about "
-"it.)"
+msgid "(If I forgot you please yell at me in the discord. Do not be polite about it.)"
 msgstr "(빼먹은 사람 있으면 디스코드에서 소리 지르세요. 예의 따위 필요 없어요.)"
 
 #. x1
@@ -1471,7 +1386,7 @@ msgid ""
 "Take this <color=#FF838D>unique code</color> over to our new game <color=#FF838D>Sculplings</color> to unlock something special!"
 msgstr ""
 "<b><color=#FF838D>JustActNatural 코드</color></b>\n"
-"이 <color=#FF838D>고유 코드</color>를 새 게임 <color=#FF838D>스컬플링</color>에 가져가면 특별한 걸 잠금 해제할 수 있어요!"
+"이 <color=#FF838D>고유 코드</color>를 새 게임 <color=#FF838D>Sculplings</color>에 가져가면 특별한 걸 잠금 해제할 수 있어요!"
 
 #. x1
 #, fuzzy
@@ -1480,8 +1395,8 @@ msgid ""
 "<b><color=#FF838D>Sculplings CODE</color></b>\n"
 "Input the <color=#FF838D>uniquie code</color> you have generated from Sculplings to unlock unique skins for <color=#FF838D>Just Act Natural!</color>"
 msgstr ""
-"<b><color=#FF838D>스컬플링 코드</color></b>\n"
-"스컬플링에서 생성한 <color=#FF838D>고유 코드</color>를 입력해 <color=#FF838D>Just Act Natural!</color>의 고유 스킨을 잠금 해제하세요"
+"<b><color=#FF838D>Sculplings 코드</color></b>\n"
+"Sculplings에서 생성한 <color=#FF838D>고유 코드</color>를 입력해 <color=#FF838D>Just Act Natural!</color>의 고유 스킨을 잠금 해제하세요"
 
 #. x2
 #, fuzzy
@@ -1559,14 +1474,12 @@ msgstr "<color=#A19ECB>8</color>"
 #, fuzzy
 msgctxt "tmp/0b8faa2a"
 msgid "<color=#FF838D>MUSEUM DLC"
-msgstr "<color=#FF838D>뮤지엄 DLC"
+msgstr "<color=#FF838D>MUSEUM DLC"
 
 #. x92
 #, fuzzy
 msgctxt "tmp/d17db5b7"
-msgid ""
-"<color=#FF8B8B>Assassinate</color> the other players with a throwing knife "
-"for points"
+msgid "<color=#FF8B8B>Assassinate</color> the other players with a throwing knife for points"
 msgstr "<color=#FF8B8B>암살</color> 투척 칼로 다른 플레이어를 암살해 점수 획득"
 
 #. x1
@@ -1600,9 +1513,7 @@ msgstr ""
 #. x1
 #, fuzzy
 msgctxt "tmp/1926b195"
-msgid ""
-"<color=white>Alright ladies and folks. It's time for the</color> Award "
-"Ceremony!"
+msgid "<color=white>Alright ladies and folks. It's time for the</color> Award Ceremony!"
 msgstr "<color=white>자, 신사숙녀 여러분. 이제</color> 시상식입니다!"
 
 #. x1
@@ -1632,13 +1543,8 @@ msgstr "<sprite=\"KeyBoard-Filled\" index=0>"
 #. x2
 #, fuzzy
 msgctxt "tmp/dc13ca16"
-msgid ""
-"A <color=#FF838D>brand new hand-sculpted stage</color> is now available as "
-"DLC! This adds a new 'Museum' stage to all Just Act Natural game modes as "
-"well as new Museum-themed cosmetics! \n"
-msgstr ""
-"<color=#FF838D>완전히 새로 조각한 무대</color>가 DLC로 출시됐습니다! 모든 Just Act Natural 게임 "
-"모드에 새로운 '뮤지엄' 무대가 추가되고 뮤지엄 테마 코스메틱도 추가됩니다! \n"
+msgid "A <color=#FF838D>brand new hand-sculpted stage</color> is now available as DLC! This adds a new 'Museum' stage to all Just Act Natural game modes as well as new Museum-themed cosmetics! \n"
+msgstr "<color=#FF838D>완전히 새로 조각한 무대</color>가 DLC로 출시됐습니다! 모든 Just Act Natural 게임 모드에 새로운 'Museum' 무대가 추가되고 Museum 테마 코스메틱도 추가됩니다! \n"
 
 #. x1
 #, fuzzy
@@ -1680,7 +1586,7 @@ msgstr "전체"
 #, fuzzy
 msgctxt "tmp/f667bdf0"
 msgid "All new MUSEUM themed <color=#FF838D>cosmetics</color>!"
-msgstr "새 뮤지엄 테마 <color=#FF838D>꾸미기</color> 아이템!"
+msgstr "새 MUSEUM 테마 <color=#FF838D>꾸미기</color> 아이템!"
 
 #. x1
 #, fuzzy
@@ -1709,8 +1615,7 @@ msgstr "진행 중인 무작위 세션에 참가하시겠습니까?"
 #. x92
 #, fuzzy
 msgctxt "tmp/eb8d2d59"
-msgid ""
-"As time progresses,  <color=#6BD1FF>NPCS</color> are removed from the map"
+msgid "As time progresses,  <color=#6BD1FF>NPCS</color> are removed from the map"
 msgstr "시간이 지나면 <color=#6BD1FF>NPC</color>가 맵에서 사라집니다"
 
 #. x1
@@ -1740,13 +1645,8 @@ msgstr "점수 자동 조정"
 #. x1
 #, fuzzy
 msgctxt "tmp/ba9d778c"
-msgid ""
-"Avatar determines how you look in the lobby AND adds your outfit to the pool"
-" of potential skins to spawn as in-match. (*Conor: Hey so rn it's just in "
-"the lobby, It'll add to the pool in a future update )"
-msgstr ""
-"아바타는 로비에서의 모습을 정하고, 매치 중 등장할 스킨 후보에 내 복장도 포함시켜 줘요. (*Conor: 지금은 로비에만 적용되고, "
-"후속 업데이트에서 후보에 포함될 거예요)"
+msgid "Avatar determines how you look in the lobby AND adds your outfit to the pool of potential skins to spawn as in-match. (*Conor: Hey so rn it's just in the lobby, It'll add to the pool in a future update )"
+msgstr "아바타는 로비에서의 모습을 정하고, 매치 중 등장할 스킨 후보에 내 복장도 포함시켜 줘요. (*Conor: 지금은 로비에만 적용되고, 후속 업데이트에서 후보에 포함될 거예요)"
 
 #. x1
 #, fuzzy
@@ -1775,8 +1675,7 @@ msgstr "바자르"
 #. x1
 #, fuzzy
 msgctxt "tmp/548e7199"
-msgid ""
-"Be nearby NPC <color=#6BD1FF>Celebrities</color> to earn points over time"
+msgid "Be nearby NPC <color=#6BD1FF>Celebrities</color> to earn points over time"
 msgstr "NPC <color=#6BD1FF>셀럽</color> 옆에 있으면 시간이 지나며 점수를 얻어요"
 
 #. x1
@@ -1900,9 +1799,7 @@ msgstr "단서:"
 #. x1
 #, fuzzy
 msgctxt "tmp/f16d1e84"
-msgid ""
-"Collect Diamonds across the map without revealing yourself as a human player"
-" to the Seeker above."
+msgid "Collect Diamonds across the map without revealing yourself as a human player to the Seeker above."
 msgstr "위 술래에게 사람 플레이어임을 들키지 않고 맵 곳곳의 다이아몬드를 모으세요."
 
 #. x2
@@ -2044,16 +1941,8 @@ msgstr "다이아몬드 잡기"
 #. x1
 #, fuzzy
 msgctxt "tmp/d08c16ad"
-msgid ""
-"Dima,  Gnomed_Breb, DecodedBunny, Pastel, Acewinters, sLynn RageTheLegend, "
-"Flawless, France for Congress, j45sal, Victinitotodilepro, Forg, Ian, Mr "
-"Geroge, Quisnawar, Kittenred, !gabi, beeepbooop, briesswells, valknut, "
-"Tomoxion, \"Ol Reliable\" Nick G, Theo Zhu"
-msgstr ""
-"Dima,  Gnomed_Breb, DecodedBunny, Pastel, Acewinters, sLynn RageTheLegend, "
-"Flawless, France for Congress, j45sal, Victinitotodilepro, Forg, Ian, Mr "
-"Geroge, Quisnawar, Kittenred, !gabi, beeepbooop, briesswells, valknut, "
-"Tomoxion, \"Ol Reliable\" Nick G, Theo Zhu"
+msgid "Dima,  Gnomed_Breb, DecodedBunny, Pastel, Acewinters, sLynn RageTheLegend, Flawless, France for Congress, j45sal, Victinitotodilepro, Forg, Ian, Mr Geroge, Quisnawar, Kittenred, !gabi, beeepbooop, briesswells, valknut, Tomoxion, \"Ol Reliable\" Nick G, Theo Zhu"
+msgstr "Dima,  Gnomed_Breb, DecodedBunny, Pastel, Acewinters, sLynn RageTheLegend, Flawless, France for Congress, j45sal, Victinitotodilepro, Forg, Ian, Mr Geroge, Quisnawar, Kittenred, !gabi, beeepbooop, briesswells, valknut, Tomoxion, \"Ol Reliable\" Nick G, Theo Zhu"
 
 #. x1
 #, fuzzy
@@ -2088,9 +1977,7 @@ msgstr "영어"
 #. x1
 #, fuzzy
 msgctxt "tmp/eccab6e3"
-msgid ""
-"Ensure you're in the same region as your friends to join or view their "
-"session."
+msgid "Ensure you're in the same region as your friends to join or view their session."
 msgstr "친구와 같은 지역에 있어야 세션에 참가하거나 볼 수 있습니다."
 
 #. x2
@@ -2114,9 +2001,7 @@ msgstr "모두가  \\n<color=#6BD1FF>숨는 사람 </color> "
 #. x1
 #, fuzzy
 msgctxt "tmp/ae914e55"
-msgid ""
-"Everyone is a hider. Find and assassinate the other players without "
-"revealing yourself."
+msgid "Everyone is a hider. Find and assassinate the other players without revealing yourself."
 msgstr "모두가 숨는 사람입니다. 정체를 들키지 않고 다른 플레이어를 찾아 암살하세요."
 
 #. x1
@@ -2152,9 +2037,7 @@ msgstr "농장"
 #. x1
 #, fuzzy
 msgctxt "tmp/b8e00022"
-msgid ""
-"For additional issues/help, please reach out to the developers through our "
-"discord server"
+msgid "For additional issues/help, please reach out to the developers through our discord server"
 msgstr "추가 문제나 도움이 필요하면 디스코드 서버로 개발자에게 문의해 주세요"
 
 #. x1
@@ -2279,8 +2162,7 @@ msgstr "도와줘! 문제가 있어요! 어른이 필요해요!"
 #. x1
 #, fuzzy
 msgctxt "tmp/0c504942"
-msgid ""
-"Hey how's it going? You can rotate around the stage as the Seeker. (A/D)"
+msgid "Hey how's it going? You can rotate around the stage as the Seeker. (A/D)"
 msgstr "안녕하세요? 술래는 A/D 키로 무대를 회전할 수 있어요."
 
 #. x94
@@ -2310,16 +2192,13 @@ msgstr "음.. 방이 없어요"
 #. x1
 #, fuzzy
 msgctxt "tmp/e56faa56"
-msgid ""
-"I am having difficulty connecting to a lobby in a remote region (Country "
-"other than yours)"
+msgid "I am having difficulty connecting to a lobby in a remote region (Country other than yours)"
 msgstr "멀리 있는 지역(내가 사는 나라 말고 다른 나라)의 로비에 접속이 잘 안 돼요"
 
 #. x1
 #, fuzzy
 msgctxt "tmp/e69098d3"
-msgid ""
-"I am having difficulty connecting to my friend's lobby in my local region."
+msgid "I am having difficulty connecting to my friend's lobby in my local region."
 msgstr "같은 지역의 친구 로비에 접속이 잘 안 돼요."
 
 #. x1
@@ -2501,8 +2380,7 @@ msgstr "로딩 중..."
 #. x1
 #, fuzzy
 msgctxt "tmp/1e18bea7"
-msgid ""
-"Looking for more players? Join our Discord to connect with more players!"
+msgid "Looking for more players? Join our Discord to connect with more players!"
 msgstr "다른 플레이어가 필요하신가요? 디스코드에 접속해 더 많은 플레이어를 만나보세요!"
 
 #. x1
@@ -2597,7 +2475,7 @@ msgstr "오른쪽 이동"
 #, fuzzy
 msgctxt "tmp/68d282d3"
 msgid "Museum"
-msgstr "뮤지엄"
+msgstr "Museum"
 
 #. x94
 #, fuzzy
@@ -2637,7 +2515,7 @@ msgid ""
 "<color=white><size=25>From Sculplings"
 msgstr ""
 "새 스킨\n"
-"<color=white><size=25>스컬플링에서"
+"<color=white><size=25>Sculplings에서"
 
 #. x1
 #, fuzzy
@@ -2822,9 +2700,7 @@ msgstr "파티 모드"
 #. x1
 #, fuzzy
 msgctxt "tmp/28282aea"
-msgid ""
-"Pay once and get all this plus all additional content that will be added "
-"periodically!"
+msgid "Pay once and get all this plus all additional content that will be added periodically!"
 msgstr "한 번 결제로 이 모든 것과 주기적으로 추가되는 모든 콘텐츠를 받으세요!"
 
 #. x94
@@ -2888,8 +2764,7 @@ msgstr "플레이어x"
 #. x1
 #, fuzzy
 msgctxt "tmp/ac4f60bb"
-msgid ""
-"Please note. performance issues may occur when exaggerating the settings."
+msgid "Please note. performance issues may occur when exaggerating the settings."
 msgstr "참고! 설정을 과하게 올리면 성능 문제가 생길 수 있어요."
 
 #. x1
@@ -3251,16 +3126,8 @@ msgstr "스캐빈저"
 #. x2
 #, fuzzy
 msgctxt "tmp/b1b05e9f"
-msgid ""
-"Sculplings is a mashup of <color=#FF838D>roguelikes</color> with traditional"
-" monster fighter games! Each run has players "
-"<color=#FF838D>collecting</color> and battling a random assortment of "
-"<color=#FF838D>hand-sculpted monsters</color> in the hopes of reaching the "
-"Sculpling Champions!"
-msgstr ""
-"스컬플링은 <color=#FF838D>로그라이크</color>와 전통 몬스터 배틀 게임을 섞은 게임입니다! 매번 플레이어는 "
-"<color=#FF838D>손으로 빚은 몬스터</color>를 <color=#FF838D>모아</color> 무작위 조합과 싸우며 "
-"스컬플링 챔피언을 노립니다!"
+msgid "Sculplings is a mashup of <color=#FF838D>roguelikes</color> with traditional monster fighter games! Each run has players <color=#FF838D>collecting</color> and battling a random assortment of <color=#FF838D>hand-sculpted monsters</color> in the hopes of reaching the Sculpling Champions!"
+msgstr "Sculplings는 <color=#FF838D>로그라이크</color>와 전통 몬스터 배틀 게임을 섞은 게임입니다! 매번 플레이어는 <color=#FF838D>손으로 빚은 몬스터</color>를 <color=#FF838D>모아</color> 무작위 조합과 싸우며 Sculplings 챔피언을 노립니다!"
 
 #. x1
 #, fuzzy
@@ -3391,8 +3258,7 @@ msgstr "찌르기"
 #. x2
 #, fuzzy
 msgctxt "tmp/bef9daed"
-msgid ""
-"Steal the <color=#FF838D>RUBY </color>across several different game modes!"
+msgid "Steal the <color=#FF838D>RUBY </color>across several different game modes!"
 msgstr "여러 게임 모드에서 <color=#FF838D>루비</color>를 훔쳐라!"
 
 #. x1
@@ -3498,13 +3364,8 @@ msgstr "승자는:"
 #. x1
 #, fuzzy
 msgctxt "tmp/771c1b73"
-msgid ""
-"The game you're joining is currently loading a new round. I'll send you in "
-"once it's a good time. Otherwise you'll prob get weird glitches and that "
-"will make me sad. We'll try again in 10 seconds."
-msgstr ""
-"참가하려는 게임이 현재 새 라운드를 로딩 중이에요. 적당한 때가 되면 보내 드릴게요. 그렇지 않으면 이상한 버그가 생겨서 제가 슬퍼질 "
-"거예요. 10초 후에 다시 시도할게요."
+msgid "The game you're joining is currently loading a new round. I'll send you in once it's a good time. Otherwise you'll prob get weird glitches and that will make me sad. We'll try again in 10 seconds."
+msgstr "참가하려는 게임이 현재 새 라운드를 로딩 중이에요. 적당한 때가 되면 보내 드릴게요. 그렇지 않으면 이상한 버그가 생겨서 제가 슬퍼질 거예요. 10초 후에 다시 시도할게요."
 
 #. x1
 msgctxt "tmp/4ee53467"
@@ -3532,9 +3393,7 @@ msgstr ""
 #. x1
 #, fuzzy
 msgctxt "tmp/fce8bd25"
-msgid ""
-"This match has already started. Would you like to join in the middle of the "
-"match?"
+msgid "This match has already started. Would you like to join in the middle of the match?"
 msgstr "이미 시작된 경기입니다. 경기 중간에 참여하시겠어요?"
 
 #. x1
@@ -3608,12 +3467,8 @@ msgstr "잠금 해제됨"
 #. x1
 #, fuzzy
 msgctxt "tmp/b48b7134"
-msgid ""
-"Unlocked by completing: Win 10 matches <color=white>to unlock this icon.Win "
-"10 matches <color=white>to unlock this icon."
-msgstr ""
-"완료하면 잠금 해제: 10판 승리 <color=white>이 아이콘을 잠금 해제하려면 10판 승리하세요.이 아이콘을 잠금 해제하려면 "
-"10판 승리하세요."
+msgid "Unlocked by completing: Win 10 matches <color=white>to unlock this icon.Win 10 matches <color=white>to unlock this icon."
+msgstr "완료하면 잠금 해제: 10판 승리 <color=white>이 아이콘을 잠금 해제하려면 10판 승리하세요.이 아이콘을 잠금 해제하려면 10판 승리하세요."
 
 #. x94
 #, fuzzy
@@ -3684,10 +3539,7 @@ msgstr "플레이어를 기다리는 중..."
 #. x1
 #, fuzzy
 msgctxt "tmp/76d61d18"
-msgid ""
-"While this game is in development, you may find you have issues connecting "
-"to lobbies. Here's a few of the more common issues and steps to try to fix "
-"them:"
+msgid "While this game is in development, you may find you have issues connecting to lobbies. Here's a few of the more common issues and steps to try to fix them:"
 msgstr "게임이 개발 중이라 로비 연결에 문제가 있을 수 있어요. 자주 있는 문제와 해결 방법은 다음과 같아요:"
 
 #. x2
@@ -4005,9 +3857,7 @@ msgstr "그리고 마지막 보너스는..."
 #. dll ldstr
 #, fuzzy
 msgctxt "dll/8c9da691"
-msgid ""
-"Congrats to the bonus winners! But will it be enough to change the "
-"results?!?"
+msgid "Congrats to the bonus winners! But will it be enough to change the results?!?"
 msgstr "보너스 우승자 축하해요! 하지만 결과를 바꾸기엔 충분할까요?!?"
 
 #. dll ldstr
@@ -4019,9 +3869,7 @@ msgstr "한번 알아보죠! 그리고 우승자는..."
 #. dll ldstr
 #, fuzzy
 msgctxt "dll/4006f1b5"
-msgid ""
-"Hmm. Actually, it seems that no player was capable of scoring even a single "
-"point in this category. No one wins. How sad."
+msgid "Hmm. Actually, it seems that no player was capable of scoring even a single point in this category. No one wins. How sad."
 msgstr "음. 사실 이 부문에서는 단 1점이라도 낸 플레이어가 한 명도 없는 것 같네요. 우승자는 없습니다. 참 안타깝네요."
 
 #. dll ldstr
@@ -4033,15 +3881,13 @@ msgstr "이걸 위해 제 유일한 넥타이를 맸어요, 얼마나 중요한�
 #. dll ldstr
 #, fuzzy
 msgctxt "dll/21af3cb8"
-msgid ""
-"I worked really hard setting all this up, so please pretend to be excited."
+msgid "I worked really hard setting all this up, so please pretend to be excited."
 msgstr "이걸 다 준비하느라 엄청 고생했으니, 제발 신난 척이라도 해 주세요."
 
 #. dll ldstr
 #, fuzzy
 msgctxt "dll/158b4b9c"
-msgid ""
-"Remember: If you don't end up winning, you are objectively worthless :)"
+msgid "Remember: If you don't end up winning, you are objectively worthless :)"
 msgstr "기억하세요: 우승하지 못하면 당신은 객관적으로 쓸모없는 존재입니다 :)"
 
 #. dll ldstr
@@ -4053,8 +3899,7 @@ msgstr "이제 절정입니다. 정말 신나야 합니다. 제발 신나해 주
 #. dll ldstr
 #, fuzzy
 msgctxt "dll/9a67a639"
-msgid ""
-"We couldnt afford a celebrity host, so you're stuck with me, the developer."
+msgid "We couldnt afford a celebrity host, so you're stuck with me, the developer."
 msgstr "유명 진행자 섭외할 돈이 없어서 개발자인 저와 함께해야 해요."
 
 #. dll ldstr
@@ -4278,8 +4123,7 @@ msgstr "괜찮아요. 우리가 있잖아요."
 #. dll ldstr
 #, fuzzy
 msgctxt "dll/e69098d3"
-msgid ""
-"I am having difficulty connecting to my friend's lobby in my local region."
+msgid "I am having difficulty connecting to my friend's lobby in my local region."
 msgstr "같은 지역 친구의 로비에 연결하는 데 어려움을 겪고 있습니다."
 
 #. dll ldstr
@@ -4369,13 +4213,8 @@ msgstr "잠시만요..."
 #. dll ldstr
 #, fuzzy
 msgctxt "dll/36c7d8c8"
-msgid ""
-"Demo players only have access to the <color=#83D9FF>DIAMOND GRAB</color> "
-"game mode and the <color=#83D9FF>TOP ROW of 5 stages</color>. Allowing demo "
-"players in the lobby limits you to these options."
-msgstr ""
-"체험판 플레이어는 <color=#83D9FF>다이아몬드 잡기</color> 모드와 <color=#83D9FF>상단 5개 "
-"스테이지</color>만 이용할 수 있습니다. 로비에 체험판 플레이어를 허용하면 이 옵션으로 제한됩니다."
+msgid "Demo players only have access to the <color=#83D9FF>DIAMOND GRAB</color> game mode and the <color=#83D9FF>TOP ROW of 5 stages</color>. Allowing demo players in the lobby limits you to these options."
+msgstr "체험판 플레이어는 <color=#83D9FF>다이아몬드 잡기</color> 모드와 <color=#83D9FF>상단 5개 스테이지</color>만 이용할 수 있습니다. 로비에 체험판 플레이어를 허용하면 이 옵션으로 제한됩니다."
 
 #. dll ldstr
 #, fuzzy

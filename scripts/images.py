@@ -29,7 +29,7 @@ ART_BOXES = {"SelectIconButton": [(272, 72, 420, 235)],  # a whole object that p
 SKY = {"ScavengersPanelArt": [(560, 150), (480, 160), (60, 150)]}  # points on background that SAM must take out of the art (a sky as green as the leaves)
 EDGE_CUT = {"UI_Title_Online_HostMatchSELECTED": dict(w=16, top_skip=(150, 320), bottom_from=260, left_to=110)}  # the card's own outline is not art: cut a band along its top/right/bottom/left edge (not where the character crosses it)
 TOL = {"CloutChasersPanelArt": 60}  # card-colour tolerance where the sky is a long gradient or has a glow (default 45)
-MULTI_LUMP = ("DlcInGameDisplay",)  # two separate pieces of art (ruby, character)
+MULTI_LUMP = ()
 CARD_RIGHT = {"quickMatchButton": 12, "SelectIconButton": 565, "SelectAvatarButton": 564}  # the art hides the card's right edge: read off the source
 CARD_BOX = {"UI_Title_Online_HostMatchSELECTED": (26, 28, 567, 170), "HatHuntersPanelArtV2": (21, 106, 576, 506)}  # its own outline is part of the art, so the extent cannot be read: measured
 BORDER = {"UI_Title_Online_HostMatchSELECTED": (255, 255, 255)}  # white rim around the card, 4 px
@@ -62,7 +62,6 @@ SPEC = {  # boxes: per English line; gen_images.py draws the one-line Korean int
     "PrivateGameButtonHorizontal": ([(45, 15, 380, 115)], [B("비공개 방", (50, 18, 370, 108), 2)]),
     "SelectAvatarButton": ([(5, 35, 365, 255)], [B("아바타", (20, 45, 340, 145), -3), B("선택", (40, 140, 330, 250), -3)]),
     "SelectIconButton": ([(5, 35, 305, 225)], [B("아이콘", (15, 45, 290, 135), -3), B("선택", (40, 128, 280, 220), -3)]),
-    "DlcInGameDisplay": ([(155, 0, 445, 72)], [B("뮤지엄", (180, 2, 420, 68))]),
 }
 
 
@@ -74,8 +73,7 @@ KO = {  # name: (English as drawn, Korean)
     "ScavengersPanelArt": ("SCAVENGERS", "스캐빈저"), "FindGameButton2": ("Find Match", "방 찾기"),
     "quickMatchButton": ("Quick Match", "빠른 입장"), "HostGameButtonHorizontal": ("Host Game", "방 만들기"),
     "UI_Title_Online_HostMatchSELECTED": ("Host Game", "방 만들기"), "PrivateGameButtonHorizontal": ("Private", "비공개 방"),
-    "SelectAvatarButton": ("Select Avatar", "아바타 선택"), "SelectIconButton": ("Select Icon", "아이콘 선택"),
-    "DlcInGameDisplay": ("MUSEUM", "뮤 지 엄")
+    "SelectAvatarButton": ("Select Avatar", "아바타 선택"), "SelectIconButton": ("Select Icon", "아이콘 선택")
 }
 
 
@@ -358,7 +356,7 @@ def background(names):
 TWO_LINE = ("SelectAvatarButton", "SelectIconButton", "DeathRacePanelArt", "DiamondGrabPanelArt", "PartyModePanelArt", "FindGameButton2", "quickMatchButton")  # drawn as the two lines SPEC lists; every other label is one line (spaces kept)
 
 
-GROW = {"CloutChasersPanelArt": 1.0, "DlcInGameDisplay": 1.8, "PartyModePanelArt": 1.0, "ScavengersPanelArt": 1.1, "HostGameButtonHorizontal": 1.0, "FindGameButton2": 1.0, "quickMatchButton": 1.0}  # per-image override of GROW_ALL
+GROW = {"CloutChasersPanelArt": 1.0, "PartyModePanelArt": 1.0, "ScavengersPanelArt": 1.1, "HostGameButtonHorizontal": 1.0, "FindGameButton2": 1.0, "quickMatchButton": 1.0}  # per-image override of GROW_ALL
 GROW_ALL = 1.25  # lettering larger than the English ink box so it can nearly cover its lower part (centred on it, bottom-aligned; capped to stay inside the sprite)
 RIGHT = {"quickMatchButton": 12, "HostGameButtonHorizontal": 6, "UI_Title_Online_HostMatchSELECTED": 6}  # px right of the centred position
 DOWN = {"HostGameButtonHorizontal": -8, "UI_Title_Online_HostMatchSELECTED": -8, "SelectAvatarButton": 10, "SelectIconButton": 10, "KillTheKingPanelArt": 15, "CloutChasersPanelArt": 15}  # px lower than the English baseline
